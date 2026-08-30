@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# EEG/raw data
+data/raw/
+data/processed/
+
+# Generated results
+results/figures/
+results/metrics/
+
+# Python packaging
+*.egg-info/
+
+# Environment / secrets
+.env
