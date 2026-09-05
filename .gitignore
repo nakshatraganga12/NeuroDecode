@@ -1,10 +1,12 @@
-# Virtual environment
+# Virtual environments
 .venv/
+venv/
+env/
 
 # Python cache
 __pycache__/
 *.py[cod]
-*.pyo
+*$py.class
 
 # Jupyter
 .ipynb_checkpoints/
@@ -12,11 +14,10 @@ __pycache__/
 # macOS
 .DS_Store
 
-# EEG/raw data
-data/raw/
-data/processed/
+# Raw EEG data
+data/
 
-# Generated results
+# Generated figures and metrics
 results/figures/
 results/metrics/
 
@@ -25,3 +26,12 @@ results/metrics/
 
 # Environment / secrets
 .env
+.streamlit/secrets.toml
+
+# IDE / editor files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
